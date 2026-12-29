@@ -1,0 +1,1 @@
+const e=require('express'),p=require('path');const a=e();a.use(e.static(p.join(__dirname,'public')));a.get('*',(r,s)=>s.sendFile(p.join(__dirname,'public','index.html')));a.listen(3013,()=>console.log('PategFuel http://127.0.0.1:3013'))
